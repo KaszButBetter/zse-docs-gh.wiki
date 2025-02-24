@@ -10,3 +10,29 @@ Nagłówek 3
 
 Nagłówek 4
 ^^^^^^^^^^^
+
+tekst
+
+. . note::
+notatka
+
+. . tip::
+tip
+
+:code:
+
+. . code-block::
+fragment kodu
+
+. . _a link::
+
+1. 1
+2. 2
+3. 3
+
+* 1
+* 2
+* 3
+
+. . image:: https://prod-printler-front-as.azurewebsites.net/media/photo/179653.jpg?mode=crop&width=638&height=900&rnd=0.0.1
+      :alt: tekst
