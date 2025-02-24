@@ -5,10 +5,20 @@
 
 tekst
 
+`fragment kodu`
+
 ![sigma wilk](https://static.wikia.nocookie.net/dungeonsiege/images/2/29/AlphaWolf.png/revision/latest/thumbnail/width/360/height/360?cb=20160817153923)
 
-1. * a
-* a
-* a
-2. * aaaaaa
-* aaaa
+[!NOTE]
+L + Ratio
+
+[!TIP]
+Git gut
+
+1. To jest lista numerowana
+* A
+* to
+* już
+* nie
+2. To jest lista numerowana
+* i tu już nie
