@@ -16,3 +16,9 @@ tekst
 * nie
 2. To jest lista numerowana
 * i tu już nie
+
+
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text | 
